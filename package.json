@@ -1,0 +1,18 @@
+{
+  "name": "knip-lt-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.13",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "@types/lodash": "^4.17.13",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
